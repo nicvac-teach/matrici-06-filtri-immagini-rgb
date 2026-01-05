@@ -1,6 +1,6 @@
 |Attenzione|
 |----------|
-|Per leggere correttamente questo documento, click destro su README.md e selezionare Open Preview.|
+|Per leggere correttamente questo documento, click destro su ESERCIZIO.md e selezionare Open Preview.|
 
 # Filtri per Immagini
 Implementiamo dei filtri per la manipolazione di immagini, utilizzando matrici per la memorizzazione dei dati RGB.

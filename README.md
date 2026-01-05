@@ -1,6 +1,10 @@
+|Attenzione|
+|----------|
+|Per leggere correttamente questo documento, click destro su README.md e selezionare Open Preview.|
+
 # Istruzioni
 **Scrivere il programma**
-- Aprire il file Esercizio.java e modificare il contenuto
+- Aprire il file Esercizio.java e modificare il contenuto, seguendo le istruzioni contenute in [ESERCIZIO.md](ESERCIZIO.md)
 
 **Eseguire il programma**
 - Aprire il file Esercizio.java
